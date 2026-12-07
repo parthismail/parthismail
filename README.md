@@ -1,4 +1,4 @@
-# Hi, I'm Parthiban Venkatesan 👋
+# Hi, I'm Parthi Venkat 👋
 
 **Senior Data Engineer / Data Architect — Frisco, TX**
 
